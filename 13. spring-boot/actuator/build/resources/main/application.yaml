@@ -1,0 +1,32 @@
+management:
+  info:
+    java:
+      enabled: true
+    os:
+      enabled: true
+    env:
+      enabled: true
+  server:
+    port: 8080  # 평소에는 endpoint가 로컬 서버에 노출되면 안되기 때문에 9292 등의 다른 포트로 변경해서 사용한다.
+
+  endpoint:
+    shutdown:
+      enabled: true
+    health:
+      show-components: always
+#      show-details: always
+
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+info:
+  app:
+    name: hello-actuator
+    compony: yh
+
+logging:
+  level:
+    hello.controller: debug
+
