@@ -15,11 +15,16 @@ public class OrderServiceImpl implements OrderService {
     private final MemberRepository memberRepository;
     private final DisCountPolicy disCountPolicy;
 
-    @Autowired
     public OrderServiceImpl(MemberRepository memberRepository, DisCountPolicy disCountPolicy) {
         this.memberRepository = memberRepository;
         this.disCountPolicy = disCountPolicy;
     }
+
+    //    @Autowired
+//    public OrderServiceImpl(MemberRepository memberRepository, DisCountPolicy disCountPolicy) {
+//        this.memberRepository = memberRepository;
+//        this.disCountPolicy = disCountPolicy;
+//    }
 
     @Override
     public Order createOrder(Long memberId, String itemName, int itemPrice) {

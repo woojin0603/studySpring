@@ -37,4 +37,5 @@ public class OrderServiceTest {
 //        orderService.setMemberRepository(new MemoryMemberRepository());
 //        orderService.setDisCountPolicy(new FixDiscountPolicy());
 //    }
+
 }
