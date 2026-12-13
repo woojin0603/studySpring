@@ -10,4 +10,10 @@ public class SpringmvcApplication {
 		SpringApplication.run(SpringmvcApplication.class, args);
 	}
 
+	static class hello {
+		private String name;
+
+	}
+
+
 }
